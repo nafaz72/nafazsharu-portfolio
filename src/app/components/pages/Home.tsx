@@ -2,6 +2,7 @@ import { useRef } from 'react'
 import { Link } from 'react-router'
 import { ArrowRight } from 'lucide-react'
 import { motion, useScroll, useTransform, useInView, useReducedMotion } from 'motion/react'
+import nafazSharuImage from '../../../assets/nafazsharu.jpg'
 import { projects } from '../data/projects'
 
 const U = 'https://images.unsplash.com/photo'
@@ -378,7 +379,7 @@ function Approach() {
       </div>
       <div className="relative overflow-hidden order-1 lg:order-2" style={{ minHeight: 400, borderLeft: '1px solid rgba(245,240,232,0.12)' }}>
         <motion.img
-          src="/src/assets/nafazsharu.jpg"
+          src={nafazSharuImage}
           alt="Nafaz Sharu"
           className="absolute inset-0 w-full h-full object-cover object-center"
           initial={reduceMotion ? { opacity: 1 } : { opacity: 0, y: 18 }}

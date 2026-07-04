@@ -2,6 +2,7 @@ import { useRef } from 'react'
 import { Link } from 'react-router'
 import { ArrowRight } from 'lucide-react'
 import { motion, useScroll, useTransform, useInView } from 'motion/react'
+import nafazSharuImage from '../../../assets/nafazsharu.jpg'
 
 const U = 'https://images.unsplash.com/photo'
 const serif = 'Fraunces, Georgia, serif'
@@ -98,7 +99,7 @@ export function About() {
               style={{ aspectRatio: '3/4', background: CREAM_ALT, borderColor: 'rgba(26,21,16,0.12)', boxShadow: '0 24px 60px rgba(26,21,16,0.08)' }}
             >
               <img
-                src="/src/assets/nafazsharu.jpg"
+                src={nafazSharuImage}
                 alt="Nafaz Sharu"
                 className="w-full h-full object-cover object-center"
                 style={{ transform: 'scale(1.02)' }}
