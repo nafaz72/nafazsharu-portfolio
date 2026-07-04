@@ -2,7 +2,7 @@ import { useRef } from 'react'
 import { Link } from 'react-router'
 import { ArrowRight } from 'lucide-react'
 import { motion, useScroll, useTransform, useInView } from 'motion/react'
-import nafazSharuImage from '../../../assets/nafazsharu.jpg'
+import nafazSharuImage from '../../../assets/nafazsharu-fix.jpg'
 
 const U = 'https://images.unsplash.com/photo'
 const serif = 'Fraunces, Georgia, serif'

@@ -2,7 +2,7 @@ import { useRef } from 'react'
 import { Link } from 'react-router'
 import { ArrowRight } from 'lucide-react'
 import { motion, useScroll, useTransform, useInView, useReducedMotion } from 'motion/react'
-import nafazSharuImage from '../../../assets/nafazsharu.jpg'
+import nafazSharuImage from '../../../assets/nafazsharu-fix.jpg'
 import { projects } from '../data/projects'
 
 const U = 'https://images.unsplash.com/photo'
